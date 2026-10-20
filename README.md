@@ -85,7 +85,7 @@ I build and test across Windows and WSL Ubuntu, using Docker containers and CLI 
   [Live Demo](https://interviewcoachai-black.vercel.app/) · [Repo](https://github.com/Mission-Ready/l5-adv-2026-jul-l5-adv-mission-3-rodrigonunes2004)
 
 - 🛡️ **Tina – AI Insurance Recommendation Assistant** – A dark-theme conversational insurance assistant for Turners New Zealand, built with Next.js, TypeScript, and the Google Gemini API.
-  [Live Demo](tina-insurance-assistant.vercel.app) · [Repo](https://github.com/Mission-Ready/l5-adv-2026-jul-l5-adv-mission-4-rodrigonunes2004)
+  [Live Demo](https://tina-insurance-assistant.vercel.app/) · [Repo](https://github.com/Mission-Ready/l5-adv-2026-jul-l5-adv-mission-4-rodrigonunes2004)
 
 - 🔨 **Auction Manager (Mission 5, Phase 1)** – A Node.js application for managing auction listings, featuring a CLI built with Commander and Inquirer, an Express API for keyword-based auction sea[...]
   [Repo](https://github.com/Mission-Ready/l5-adv-2026-jul-l5-adv-mission-5-phase-1-rodrigonunes2004)
