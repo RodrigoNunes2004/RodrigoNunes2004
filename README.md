@@ -82,7 +82,7 @@ I build and test across Windows and WSL Ubuntu, using Docker containers and CLI 
   [Repo](https://github.com/Mission-Ready/l5-adv-2026-jul-l5-adv-mission-1-rodrigonunes2004)
 
 - 🤖 **Interview Coach — Mission Ready (ADV Mission 3)** – A modern AI-powered interview practice application built with Next.js 15, Tailwind CSS, shadcn/ui, and Gemini.
-  [Live Demo](https://interviewcoachai-black.vercel.app/) · [Repo](https://github.com/Mission-Ready/l5-adv-2026-jul-l5-adv-mission-3-rodrigonunes2004)
+  [Live Demo](https://interview-coach-gf3feowfu-rodrigonunes2004.vercel.app/) · [Repo](https://github.com/Mission-Ready/l5-adv-2026-jul-l5-adv-mission-3-rodrigonunes2004)
 
 - 🛡️ **Tina – AI Insurance Recommendation Assistant** – A dark-theme conversational insurance assistant for Turners New Zealand, built with Next.js, TypeScript, and the Google Gemini API.
   [Live Demo](https://tina-insurance-assistant.vercel.app/) · [Repo](https://github.com/Mission-Ready/l5-adv-2026-jul-l5-adv-mission-4-rodrigonunes2004)
