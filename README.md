@@ -78,7 +78,7 @@
 | **TideDesk** | Developed **69 API route files, 106 exported HTTP method handlers and 23 Prisma data models**. |
 | **Banking System** | Implemented **36 HTTP endpoints and 18 defined xUnit test methods**. |
 | **Interview Coach** | Shared team test suite independently rerun: **14 passing tests across four files**. |
-| **Tina** | Implemented **eight defined test cases across six suites**. |
+| **Tina** | Project test suite contains **eight defined test cases across six suites**. |
 
 > **Engineering Evidence Note:** These figures describe audited engineering scope and documented outcomes, not commercial performance or test coverage. Defined test counts are distinct from executed passing tests. The CaterCalc Pro CI recovery is documented rather than independently reproduced during the audit.
 
@@ -184,7 +184,7 @@ I build and test across Windows and WSL Ubuntu, using Docker containers and CLI 
 
 ### Collaborative & Academic Projects
 
-- 🎓 **Mission X – School System for Teachers & Students** – A full-stack school management system developed as part of the Mission Ready programme, with separate backend and frontend applications [...]
+- 🎓 **Mission X – School System for Teachers & Students** — A full-stack school management system developed collaboratively through the Mission Ready programme, with separate backend and frontend applications.
   [Backend Repo](https://github.com/Mission-Ready/2604-L4FT22-missionx-backend-t2) · [Frontend Repo](https://github.com/Mission-Ready/2604-L4FT22-missionx-frontend-t2)
 
 - 🚗 **AI Vehicle Classifier** – A prototype for Car Insurance that classifies a vehicle type from an uploaded photo using Azure Custom Vision.
@@ -196,10 +196,10 @@ I build and test across Windows and WSL Ubuntu, using Docker containers and CLI 
 - 🛡️ **Tina – AI Insurance Recommendation Assistant** – A dark-theme conversational insurance assistant for Turners New Zealand, built with Next.js, TypeScript, and the Google Gemini API.
   [Live Demo](https://tina-insurance-assistant.vercel.app/) · [Repo](https://github.com/Mission-Ready/l5-adv-2026-jul-l5-adv-mission-4-rodrigonunes2004)
 
-- 🔨 **Auction Manager (Mission 5, Phase 1)** – A Node.js application for managing auction listings, featuring a CLI built with Commander and Inquirer, an Express API for keyword-based auction sea[...]
+- 🔨 **Auction Manager (Mission 5, Phase 1)** — A Node.js application for managing auction listings, featuring a CLI built with Commander and Inquirer and an Express REST API supporting keyword-based auction searches.
   [Repo](https://github.com/Mission-Ready/l5-adv-2026-jul-l5-adv-mission-5-phase-1-rodrigonunes2004)
 
-- ⛽ **Energy Station Finder (Mission 5, Phase 2)** – A responsive full-stack application based on a supplied Z Energy UX prototype. Users can find Energy stations, view station details, plan trips[...]
+- ⛽ **Energy Station Finder (Mission 5, Phase 2)** — A responsive full-stack application based on a supplied Z Energy UX prototype, enabling users to locate energy stations, view station details and plan trips.
   [Repo](https://github.com/Mission-Ready/l5-adv-2026-jul-l5-adv-mission-5-phase-2-rodrigonunes2004)
 
 ---
