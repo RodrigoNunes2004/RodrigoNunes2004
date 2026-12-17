@@ -10,10 +10,6 @@
 
 ---
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/RodrigoNunes2004/RodrigoNunes2004/master/Designer.png" alt="Rodrigo Nunes coding at his workstation" width="100%" />
-</p>
-
 <div align="center">
   <h2>👨🏻‍💻 About Me</h2>
 
