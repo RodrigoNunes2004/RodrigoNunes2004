@@ -14,34 +14,42 @@
   <h2>👨🏻‍💻 About Me</h2>
 
   <p>
-    <strong>Rodrigo Nunes | Software Developer | Full-Stack, Automation & QA</strong>
+    <strong>Rodrigo Nunes | Software Developer | Full-Stack, Automation &amp; QA</strong>
     <br><br>
     📍 Tauranga, Bay of Plenty, New Zealand
     <br>
-    🟢 Open to Work | On-site, Hybrid & Remote Opportunities
+    🟢 Open to Work | On-site, Hybrid &amp; Remote Opportunities
     <br>
     🇳🇿 New Zealand Permanent Resident | Available Immediately
   </p>
 
   <p>
-    I'm a software developer combining 16 years of professional hospitality
-    experience with hands-on software engineering experience at Checkmate
-    and independent SaaS development.
+    I'm a software developer specialising in full-stack development,
+    backend engineering, software automation and quality assurance,
+    with hands-on engineering experience at Checkmate and independent
+    SaaS product development.
   </p>
 
   <p>
-    I specialise in translating complex business requirements into practical,
-    reliable and tested software solutions, with a focus on full-stack
-    development, backend engineering, software automation, quality assurance
-    and cloud-based applications.
+    I hold a Level 5 qualification in Web Design and Development and
+    a Level 6 qualification in Software Development. I focus on
+    translating complex business requirements into practical, reliable,
+    maintainable and tested software solutions.
   </p>
 
   <p>
-    My engineering experience includes developing verification automation
-    workflows using Python, AWS Lambda and PHP at Checkmate, building
-    independent SaaS platforms such as CaterCalc Pro and TideDesk, and
-    contributing to collaborative software engineering projects through
-    Mission Ready HQ.
+    My engineering experience includes contributing to three verification
+    automation workflows across New Zealand and Australia using Python,
+    AWS Lambda and PHP at Checkmate, developing independent SaaS
+    platforms such as CaterCalcPro and TideDesk, and contributing to
+    collaborative software engineering projects through Mission Ready HQ.
+  </p>
+
+  <p>
+    My commercial and operational background strengthens my understanding
+    of business requirements, process optimisation and customer needs.
+    I value engineering accountability, automated testing, collaborative
+    development and responsible AI-assisted software engineering.
   </p>
 
   <p>
@@ -63,7 +71,7 @@
     <br>
     Quality Assurance · SaaS Development · Cloud Engineering
     <br>
-    Clean Architecture · Continuous Integration & Delivery
+    Clean Architecture · Continuous Integration &amp; Delivery
   </p>
 </div>
 
