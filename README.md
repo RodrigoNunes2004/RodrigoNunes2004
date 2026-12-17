@@ -68,7 +68,6 @@
 </div>
 
 ---
----
 
 ## 📊 Selected Engineering Achievements
 
@@ -129,7 +128,6 @@ Collaborative engineering training covering full-stack development, AI integrati
 
 **Technologies:** Next.js · TypeScript · React · Gemini API · Azure Custom Vision · Node.js · MongoDB · Docker · GitHub Actions · Jira
 
----
 ---
 
 ## 🛠 Tech Stack
@@ -209,9 +207,10 @@ I build and test across Windows and WSL Ubuntu, using Docker containers and CLI 
 ## 🚀 My GitHub Stats
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=RodrigoNunes2004" alt="Profile details" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=RodrigoNunes2004" alt="Top languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=RodrigoNunes2004&theme=github_dark" alt="GitHub contribution statistics" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=RodrigoNunes2004&theme=github_dark" alt="Top languages by repository" />
 </div>
+
 
 ---
 
