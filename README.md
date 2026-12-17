@@ -1,20 +1,12 @@
 # 👋 Rodrigo Nunes
-[![Typing SVG](https://readme-typing-svg.demolab.com?size=28&duration=3000&color=1A9AF7&lines=Full-Stack+Software+Engineer;TypeScript+%7C+React+%7C+Next.js;Node.js+%7C+C%23+%7C+ASP.NET+Core)](https://readme-typing-svg.demolab.com?size=28&duration=3000&color=1A9AF7&lines=Full-Stack+Software+Engineer;TypeScript+%7C+React+%7C+Next.js;Node.js+%7C+C%23+%7C+ASP.NET+Core)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3500&pause=1000&color=1A9AF7&width=850&lines=Full-Stack+Software+Developer;C%23%2F.NET+%7C+Python+%7C+TypeScript;React+%7C+Next.js+%7C+Node.js;AWS+Lambda+%7C+Docker+%7C+CI%2FCD;Software+Automation+%7C+QA+%7C+SaaS;Open+to+Work+%E2%80%93+New+Zealand)](https://git.io/typing-svg)
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/rodrigo-fraga-nunes-82418675/">
-    <img src="https://img.shields.io/badge/-My%20LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://x.com/RodrigoDeFraga1/">
-    <img src="https://img.shields.io/badge/-My%20X%20Profile-000000?style=flat-square&logo=X&logoColor=white" alt="X"/>
-  </a>
-  <a href="https://d-dev-folio.vercel.app">
-    <img src="https://img.shields.io/badge/My%20portfolio%20website-8A2BE2?style=flat-square" alt="Portfolio"/>
-  </a>
-  <a href="mailto:rdefraganunes@gmail.com">
-    <img src="https://img.shields.io/badge/-Send%20Me%20a%20Message-D14836?style=flat-square&logo=Gmail&logoColor=white" alt="Email"/>
-  </a>
-</p>
+  <a href="https://www.linkedin.com/in/rodrigo-fraga-nunes-82418675/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://x.com/RodrigoDeFraga1/"><img src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white" alt="X"/></a>
+  <a href="https://d-dev-folio.vercel.app/"><img src="https://img.shields.io/badge/Developer_Portfolio-8A2BE2?style=flat-square" alt="Portfolio"/></a>
+  <a href="mailto:rdefraganunes@gmail.com"><img src="https://img.shields.io/badge/Contact-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
+</p><p align="center"><img src="https://raw.githubusercontent.com/RodrigoNunes2004/RodrigoNunes2004/master/Designer.png" alt="Rodrigo Nunes coding at his workstation" width="100%"/></p>
 
 ---
 
@@ -24,14 +16,124 @@
 
 <div align="center">
   <h2>👨🏻‍💻 About Me</h2>
-  <p style="max-width:880px;">
-    <strong>Rodrigo Nunes | Full-Stack Software Engineer</strong><br>
-    <strong>Search keywords:</strong> Full-Stack Developer, TypeScript, React, Next.js, Node.js, C#, ASP.NET Core, Azure, Web Development, Scalable Systems<br>
-    📍 Tauranga, Bay of Plenty, New Zealand • Open to hybrid and remote roles<br><br>
-    I'm a full-stack software engineer focused on building scalable, modern, and user-friendly digital products. I work with TypeScript, React, Next.js, Node.js, C#, ASP.NET Core, and Azure to design and develop robust applications that solve real-world problems.
+
+  <p>
+    <strong>Rodrigo Nunes | Software Developer | Full-Stack, Automation & QA</strong>
+    <br><br>
+    📍 Tauranga, Bay of Plenty, New Zealand
+    <br>
+    🟢 Open to Work | On-site, Hybrid & Remote Opportunities
+    <br>
+    🇳🇿 New Zealand Permanent Resident | Available Immediately
+  </p>
+
+  <p>
+    I'm a software developer combining 16 years of professional hospitality
+    experience with hands-on software engineering experience at Checkmate
+    and independent SaaS development.
+  </p>
+
+  <p>
+    I specialise in translating complex business requirements into practical,
+    reliable and tested software solutions, with a focus on full-stack
+    development, backend engineering, software automation, quality assurance
+    and cloud-based applications.
+  </p>
+
+  <p>
+    My engineering experience includes developing verification automation
+    workflows using Python, AWS Lambda and PHP at Checkmate, building
+    independent SaaS platforms such as CaterCalc Pro and TideDesk, and
+    contributing to collaborative software engineering projects through
+    Mission Ready HQ.
+  </p>
+
+  <p>
+    <strong>Core Technologies</strong>
+    <br>
+    C#/.NET · Python · TypeScript · JavaScript · PHP
+    <br>
+    React · Next.js · Node.js · ASP.NET Core · REST APIs
+    <br>
+    PostgreSQL · SQL Server · MySQL · MongoDB
+    <br>
+    AWS Lambda · Docker · GitHub Actions · CI/CD · Automated Testing
+  </p>
+
+  <p>
+    <strong>Professional Interests</strong>
+    <br>
+    Full-Stack Development · Backend Engineering · Software Automation
+    <br>
+    Quality Assurance · SaaS Development · Cloud Engineering
+    <br>
+    Clean Architecture · Continuous Integration & Delivery
   </p>
 </div>
 
+---
+---
+
+## 📊 Selected Engineering Achievements
+
+| Project | Engineering Evidence |
+| :--- | :--- |
+| **CaterCalc Pro V2** | Expanded the defined Vitest suite from **27 to 124 test cases** across 21 files — approximately **359% growth**. |
+| **CaterCalc Pro V2** | Documented TypeScript CI recovery from **62 compiler errors to zero**, while retaining strict null checking. |
+| **TideDesk** | Developed **69 API route files, 106 exported HTTP method handlers and 23 Prisma data models**. |
+| **Banking System** | Implemented **36 HTTP endpoints and 18 defined xUnit test methods**. |
+| **Interview Coach** | Shared team test suite independently rerun: **14 passing tests across four files**. |
+| **Tina** | Implemented **eight defined test cases across six suites**. |
+
+> **Engineering Evidence Note:** These figures describe audited engineering scope and documented outcomes, not commercial performance or test coverage. Defined test counts are distinct from executed passing tests. The CaterCalc Pro CI recovery is documented rather than independently reproduced during the audit.
+
+---
+
+## 💼 Professional Experience
+
+### 🏢 Checkmate — Software Engineering Intern
+
+**October–December 2026** · Mission Ready HQ Level 6 placement
+
+Contributed to verification automation workflows using Python, AWS Lambda and PHP, and collaborated on multi-service testing, issue documentation and Agile delivery.
+
+- Contributed to three verification automation workflows across two countries.
+- Developed two Python automation workflows using AWS Lambda.
+- Implemented PHP inbound email processing.
+- Supported multi-service testing and software quality assurance.
+- Identified and documented software permission inconsistencies.
+- Collaborated through Agile sprints and technical discussions.
+
+**Technologies:** Python · AWS Lambda · PHP · React · MySQL · Redis · Amazon SQS · Docker Compose · WSL · LocalStack · Playwright
+
+> Employer-owned source code and confidential implementation details are not included in this portfolio.
+
+### 🚀 Independent Software Development
+
+Developing SaaS applications for catering and surf-school operations, combining commercial domain knowledge with full-stack development, database design, payment integrations and automated testing.
+
+- **CaterCalc Pro:** Catering management, recipe costing, menu planning, inventory management and AI-assisted recipe workflows.
+- **TideDesk:** Multi-tenant surf-school management, CRM, public bookings, equipment rentals, instructor management and payment integrations.
+- Automated testing, CI/CD pipelines and operational safeguards.
+- Relational database design and cloud-based application development.
+
+**Technologies:** TypeScript · React · Next.js · Node.js · Express · PostgreSQL · Prisma · Drizzle · Stripe · Vercel · Vitest · GitHub Actions
+
+### 🎓 Mission Ready HQ — Software Engineering Accelerator
+
+**2026** · Collaborative Software Engineering Training
+
+Collaborative engineering training covering full-stack development, AI integration, software quality assurance and DevOps.
+
+- Served as Release Engineer within a three-person Interview Coach development team.
+- Established CI/CD infrastructure and supported shared development workflows.
+- Supported deployment documentation, branching and pull request reviews.
+- Contributed to AI-powered insurance analysis, vehicle classification and auction management applications.
+- Applied Agile methodologies and collaborative software development practices.
+
+**Technologies:** Next.js · TypeScript · React · Gemini API · Azure Custom Vision · Node.js · MongoDB · Docker · GitHub Actions · Jira
+
+---
 ---
 
 ## 🛠 Tech Stack
@@ -75,7 +177,20 @@ I build and test across Windows and WSL Ubuntu, using Docker containers and CLI 
 
 ## 📌 Featured Projects
 
-- 🎓 **Mission X – School System for Teachers & Students** – A full-stack school management system developed as part of the Mission Ready programme, with separate backend and frontend applicatio[...]
+### Independent Software Development
+
+- 🍽️ **CaterCalc Pro** — Full-stack catering management SaaS featuring measurement-aware recipe costing, menu planning, inventory management, AI-assisted recipe workflows and automated regression testing.
+  [Repository](https://github.com/RodrigoNunes2004/caterCalcPro) · [Version 2](https://github.com/RodrigoNunes2004/CaterCalcProVersion-2)
+
+- 🏄 **TideDesk** — Multi-tenant surf-school management SaaS featuring CRM, public bookings, equipment rentals, instructor management, payment integrations and scheduled automation.
+  [Repository](https://github.com/RodrigoNunes2004/tidedesk)
+
+- 🏦 **Banking System** — ASP.NET Core 8 banking application demonstrating Clean Architecture, REST APIs, React, PostgreSQL, xUnit testing and GitHub Actions.
+  [Repository](https://github.com/RodrigoNunes2004/BankingSystem)
+
+### Collaborative & Academic Projects
+
+- 🎓 **Mission X – School System for Teachers & Students** – A full-stack school management system developed as part of the Mission Ready programme, with separate backend and frontend applications [...]
   [Backend Repo](https://github.com/Mission-Ready/2604-L4FT22-missionx-backend-t2) · [Frontend Repo](https://github.com/Mission-Ready/2604-L4FT22-missionx-frontend-t2)
 
 - 🚗 **AI Vehicle Classifier** – A prototype for Car Insurance that classifies a vehicle type from an uploaded photo using Azure Custom Vision.
